@@ -1,0 +1,188 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <!-- Estrutura inicial e recursos da página de autenticação -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta name="description" content="Entre ou crie sua conta no Barber Club.">
+
+  <title>Entrar | Barber Club</title>
+
+  <link rel="stylesheet" href="login.css">
+  <script src="login.js" defer></script>
+</head>
+
+<body>
+  <!-- Conteúdo principal do formulário de login e cadastro -->
+  <main class="auth-container">
+
+    <a href="index.html" class="logo">
+      BARBER<span>CLUB</span>
+    </a>
+
+    <section class="auth-card">
+      <!-- Cabeçalho do formulário com título e descrição -->
+
+      <div class="auth-header">
+        <h1 id="form-title">Bem-vindo de volta</h1>
+        <p id="form-description">
+          Entre na sua conta para continuar.
+        </p>
+      </div>
+
+      <!-- Formulário de login -->
+      <form id="login-form" class="auth-form">
+
+        <div class="form-group">
+          <label for="login-email">E-mail</label>
+          <input
+            type="email"
+            id="login-email"
+            name="email"
+            placeholder="seu@email.com"
+            autocomplete="email"
+            required
+          >
+        </div>
+
+        <div class="form-group">
+          <label for="login-password">Senha</label>
+          <input
+            type="password"
+            id="login-password"
+            name="password"
+            placeholder="Digite sua senha"
+            autocomplete="current-password"
+            required
+          >
+        </div>
+
+        <p class="forgot-password">
+          <button type="button" class="text-link" id="forgot-password">
+            Esqueci minha senha
+          </button>
+        </p>
+
+        <button type="submit" class="btn-primary">
+          Entrar
+        </button>
+
+        <div class="divider">
+          <span>ou continue com</span>
+        </div>
+
+        <button type="button" class="btn-google">
+          <svg viewBox="0 0 48 48" aria-hidden="true">
+            <path fill="#EA4335"
+              d="M24 9.5c3.5 0 6.6 1.2 9 3.5l6.7-6.7C35.6 2.4 30.2 0 24 0 14.6 0 6.5 5.4 2.5 13.3l7.8 6.1C12.2 13.4 17.6 9.5 24 9.5Z"
+              transform="translate(0 4)"/>
+            <path fill="#4285F4"
+              d="M47.5 24.5c0-1.6-.2-3.1-.5-4.5H24v9h13.2c-.6 3-2.3 5.5-4.8 7.2l7.6 5.9c4.7-4.3 7.5-10.5 7.5-17.6Z"/>
+            <path fill="#FBBC05"
+              d="M9.7 28.6c-.5-1.4-.8-3-.8-4.6s.3-3.2.8-4.6l-7.8-6.1C.7 16.5 0 20.1 0 24s.7 7.5 1.9 10.7l7.8-6.1Z"
+              transform="translate(0 0)"/>
+            <path fill="#34A853"
+              d="M24 48c6.5 0 12-2.1 16-5.9l-7.6-5.9c-2.1 1.4-4.8 2.3-8.4 2.3-6.4 0-11.8-4.3-13.7-10.1l-7.8 6.1C6.5 42.6 14.6 48 24 48Z"
+              transform="translate(0 -1)"/>
+          </svg>
+          Entrar com Google
+        </button>
+
+        <p class="switch-text">
+          Ainda não tem conta?
+          <button type="button" class="text-link" id="show-signup">
+            Inscrever-se
+          </button>
+        </p>
+
+      </form>
+
+      <!-- Formulário de cadastro, oculto até a troca de aba -->
+      <form id="signup-form" class="auth-form hidden">
+
+        <div class="form-group">
+          <label for="signup-name">Nome completo</label>
+          <input
+            type="text"
+            id="signup-name"
+            name="name"
+            placeholder="Seu nome"
+            autocomplete="name"
+            required
+          >
+        </div>
+
+        <div class="form-group">
+          <label for="signup-email">E-mail</label>
+          <input
+            type="email"
+            id="signup-email"
+            name="email"
+            placeholder="seu@email.com"
+            autocomplete="email"
+            required
+          >
+        </div>
+
+        <div class="form-group">
+          <label for="signup-password">Senha</label>
+          <input
+            type="password"
+            id="signup-password"
+            name="password"
+            placeholder="Mínimo de 8 caracteres"
+            minlength="8"
+            autocomplete="new-password"
+            required
+          >
+        </div>
+
+        <div class="form-group">
+          <label for="confirm-password">Confirmar senha</label>
+          <input
+            type="password"
+            id="confirm-password"
+            name="confirm-password"
+            placeholder="Digite a senha novamente"
+            minlength="8"
+            autocomplete="new-password"
+            required
+          >
+        </div>
+
+        <button type="submit" class="btn-primary">
+          Criar minha conta
+        </button>
+
+        <div class="divider">
+          <span>ou cadastre-se com</span>
+        </div>
+
+        <button type="button" class="btn-google">
+          <span class="google-g">G</span>
+          Cadastrar com Google
+        </button>
+
+        <p class="switch-text">
+          Já tem uma conta?
+          <button type="button" class="text-link" id="show-login">
+            Entrar
+          </button>
+        </p>
+
+      </form>
+
+      <!-- Mensagem de feedback após ações de autenticação -->
+      <p id="auth-message" class="auth-message" role="status"></p>
+
+    </section>
+
+    <a href="index.html" class="back-link">
+      ← Voltar para o site
+    </a>
+
+  </main>
+</body>
+</html>

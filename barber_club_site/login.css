@@ -1,0 +1,251 @@
+
+/* Configuração de cores e estilos básicos para a página de autenticação. */
+:root {
+  --background: #101010;
+  --card: #191919;
+  --gold: #d4af65;
+  --gold-hover: #e7c781;
+  --text: #f5f5f5;
+  --muted: #a5a5a5;
+  --border: #363636;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Define o fundo escuro e a tipografia geral do layout. */
+body {
+  min-height: 100vh;
+  background: var(--background);
+  color: var(--text);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.auth-container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 30px 18px;
+}
+
+.logo {
+  margin-bottom: 28px;
+  color: var(--text);
+  font-size: 27px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  text-decoration: none;
+}
+
+.logo span {
+  color: var(--gold);
+}
+
+.auth-card {
+  width: 100%;
+  max-width: 430px;
+  padding: 35px;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  box-shadow: 0 15px 40px #00000035;
+}
+
+.auth-header {
+  text-align: center;
+  margin-bottom: 28px;
+}
+
+.auth-header h1 {
+  font-size: 26px;
+  margin-bottom: 10px;
+}
+
+.auth-header p {
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+/* Layout em coluna para os campos do formulário. */
+.auth-form {
+  display: flex;
+  flex-direction: column;
+  gap: 19px;
+}
+
+.hidden {
+  display: none;
+}
+
+/* Agrupa rótulo e input de cada campo. */
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.form-group label {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 14px;
+  background: #111111;
+  border: 1px solid var(--border);
+  border-radius: 7px;
+  color: var(--text);
+  font-size: 15px;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.form-group input::placeholder {
+  color: #777777;
+}
+
+.form-group input:focus {
+  border-color: var(--gold);
+}
+
+/* Estilo compartilhado dos botões primários e sociais. */
+.btn-primary,
+.btn-google {
+  width: 100%;
+  min-height: 48px;
+  border-radius: 7px;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.btn-primary {
+  border: none;
+  background: var(--gold);
+  color: #17130b;
+}
+
+.btn-primary:hover {
+  background: var(--gold-hover);
+}
+
+/* Divisor visual entre o formulário e o login social. */
+.divider {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.divider::before,
+.divider::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: var(--border);
+}
+
+.btn-google {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 12px;
+  background: #ffffff;
+  border: 1px solid #dddddd;
+  color: #222222;
+}
+
+.btn-google:hover {
+  background: #eeeeee;
+}
+
+.btn-google svg {
+  width: 20px;
+  height: 20px;
+}
+
+.google-g {
+  font-size: 21px;
+  font-weight: 800;
+  color: #4285f4;
+}
+
+/* Textos de troca entre cadastro e login. */
+.switch-text {
+  color: var(--muted);
+  text-align: center;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.forgot-password {
+  margin-top: -11px;
+  text-align: right;
+  font-size: 13px;
+}
+
+.text-link {
+  padding: 0;
+  background: none;
+  border: none;
+  color: var(--gold);
+  font-size: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.text-link:hover {
+  text-decoration: underline;
+}
+
+/* Mensagens de feedback para erros ou sucessos. */
+.auth-message {
+  margin-top: 18px;
+  font-size: 13px;
+  line-height: 1.5;
+  text-align: center;
+}
+
+.auth-message:empty {
+  display: none;
+}
+
+.back-link {
+  margin-top: 25px;
+  color: var(--muted);
+  font-size: 13px;
+  text-decoration: none;
+}
+
+.back-link:hover {
+  color: var(--gold);
+}
+
+/* Ajustes responsivos para telas menores. */
+@media (max-width: 480px) {
+  .auth-container {
+    padding: 24px 16px;
+  }
+
+  .auth-card {
+    padding: 25px 20px;
+  }
+
+  .auth-header h1 {
+    font-size: 23px;
+  }
+
+  .logo {
+    font-size: 24px;
+  }
+}
